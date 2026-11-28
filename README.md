@@ -1,2 +1,2 @@
-# aws-cloud-security-monitoring
+# AWS project
 AWS cloud security monitoring using cloudtrail,cloudwatch,IAM,and SNS alerts.
